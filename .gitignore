@@ -16,3 +16,9 @@ local.properties
 
 # Firebase config (keep local, not in git)
 google-services.json
+
+# Signing keys and build outputs (never commit)
+*.jks
+*.keystore
+*.apk
+*.aab
