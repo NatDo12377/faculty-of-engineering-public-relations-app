@@ -15,3 +15,7 @@ Android app (Kotlin + Jetpack Compose) about the Faculty of Engineering, Ramkham
 2. Add your own `app/google-services.json` from the Firebase console.
    This file is not in git on purpose (see `.gitignore`).
 3. Sync Gradle and run the `app` configuration.
+
+## Before pushing to GitHub
+
+See [docs/github-checklist.md](docs/github-checklist.md) (Thai) for what to check before every commit and push.
